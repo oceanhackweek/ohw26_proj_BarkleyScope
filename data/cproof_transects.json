@@ -50,45 +50,17 @@
     },
     "dfo-hal1002-20261103": {
       "first_seen": "2026-11-04T05:31:42.418104+00:00",
-      "last_fix": "2026-11-30T04:19:00+00:00",
+      "last_fix": "2026-12-01T11:53:00+00:00",
       "profiles_in_box": 575
     },
     "dfo-walle652-20261023": {
       "first_seen": "2026-10-24T03:55:20.626664+00:00",
-      "last_fix": "2026-11-30T04:38:00+00:00",
+      "last_fix": "2026-12-01T02:37:00+00:00",
       "profiles_in_box": 255
     }
   },
   "source": "https://cproof.uvic.ca/gliderdata/deployments",
   "transects": [
-    {
-      "active": true,
-      "bbox_in_box": {
-        "lat": [
-          48.6943,
-          49.048
-        ],
-        "lon": [
-          -126.791,
-          -126.1933
-        ]
-      },
-      "color": "#456620",
-      "comment": "Line P deployment",
-      "deployment": "dfo-walle652-20261023",
-      "files": {
-        "grid": "https://cproof.uvic.ca/gliderdata/deployments/dfo-walle652/dfo-walle652-20261023/L0-gridfiles/dfo-walle652-20261023_grid.nc",
-        "timeseries": "https://cproof.uvic.ca/gliderdata/deployments/dfo-walle652/dfo-walle652-20261023/L0-timeseries/dfo-walle652-20261023.nc"
-      },
-      "first_seen": "2026-10-24T03:55:20.626664+00:00",
-      "glider": "dfo-walle652",
-      "last_fix": "2026-11-30T04:38:00+00:00",
-      "profiles_in_box": 255,
-      "profiles_total": 774,
-      "project": "Line P",
-      "start": "2026-10-23T19:01:00+00:00",
-      "url": "https://cproof.uvic.ca/gliderdata/deployments/dfo-walle652/dfo-walle652-20261023"
-    },
     {
       "active": true,
       "bbox_in_box": {
@@ -110,41 +82,41 @@
       },
       "first_seen": "2026-11-04T05:31:42.418104+00:00",
       "glider": "dfo-hal1002",
-      "last_fix": "2026-11-30T04:19:00+00:00",
+      "last_fix": "2026-12-01T11:53:00+00:00",
       "profiles_in_box": 575,
-      "profiles_total": 915,
+      "profiles_total": 939,
       "project": "Southern Line",
       "start": "2026-11-03T20:07:00+00:00",
       "url": "https://cproof.uvic.ca/gliderdata/deployments/dfo-hal1002/dfo-hal1002-20261103"
     },
     {
-      "active": false,
+      "active": true,
       "bbox_in_box": {
         "lat": [
-          48.1966,
-          48.8703
+          48.6943,
+          49.048
         ],
         "lon": [
-          -126.0653,
-          -125.1365
+          -126.791,
+          -126.1933
         ]
       },
-      "color": "#107D21",
-      "comment": "SVI Shelf from Bamfield",
-      "deployment": "dfo-eva035-20261013",
+      "color": "#456620",
+      "comment": "Line P deployment",
+      "deployment": "dfo-walle652-20261023",
       "files": {
-        "grid": "https://cproof.uvic.ca/gliderdata/deployments/dfo-eva035/dfo-eva035-20261013/L0-gridfiles/dfo-eva035-20261013_grid_adjusted.nc",
-        "timeseries": "https://cproof.uvic.ca/gliderdata/deployments/dfo-eva035/dfo-eva035-20261013/L0-timeseries/dfo-eva035-20261013.nc"
+        "grid": "https://cproof.uvic.ca/gliderdata/deployments/dfo-walle652/dfo-walle652-20261023/L0-gridfiles/dfo-walle652-20261023_grid.nc",
+        "timeseries": "https://cproof.uvic.ca/gliderdata/deployments/dfo-walle652/dfo-walle652-20261023/L0-timeseries/dfo-walle652-20261023.nc"
       },
-      "first_seen": "2026-10-14T04:14:05.348819+00:00",
-      "glider": "dfo-eva035",
-      "last_fix": "2026-11-01T14:07:00+00:00",
-      "profiles_in_box": 154,
-      "profiles_total": 154,
-      "project": "LB Line",
-      "start": "2026-10-13T18:40:00+00:00",
-      "url": "https://cproof.uvic.ca/gliderdata/deployments/dfo-eva035/dfo-eva035-20261013"
+      "first_seen": "2026-10-24T03:55:20.626664+00:00",
+      "glider": "dfo-walle652",
+      "last_fix": "2026-12-01T02:37:00+00:00",
+      "profiles_in_box": 255,
+      "profiles_total": 788,
+      "project": "Line P",
+      "start": "2026-10-23T19:01:00+00:00",
+      "url": "https://cproof.uvic.ca/gliderdata/deployments/dfo-walle652/dfo-walle652-20261023"
     }
   ],
-  "updated": "2026-11-30T07:09:41.616583+00:00"
+  "updated": "2026-12-01T15:05:53.073455+00:00"
 }
