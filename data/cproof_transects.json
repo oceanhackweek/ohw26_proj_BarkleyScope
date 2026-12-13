@@ -67,7 +67,7 @@
   "source": "https://cproof.uvic.ca/gliderdata/deployments",
   "transects": [
     {
-      "active": true,
+      "active": false,
       "bbox_in_box": {
         "lat": [
           48.6943,
@@ -151,5 +151,5 @@
       "url": "https://cproof.uvic.ca/gliderdata/deployments/dfo-hal1002/dfo-hal1002-20261103"
     }
   ],
-  "updated": "2026-12-11T14:17:32.430515+00:00"
+  "updated": "2026-12-13T12:29:38.631368+00:00"
 }
