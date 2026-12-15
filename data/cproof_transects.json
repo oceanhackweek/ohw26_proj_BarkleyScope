@@ -45,8 +45,8 @@
     },
     "dfo-eva035-20261201": {
       "first_seen": "2026-12-02T20:49:58.061048+00:00",
-      "last_fix": "2026-12-08T16:53:00+00:00",
-      "profiles_in_box": 96
+      "last_fix": "2026-12-15T17:37:00+00:00",
+      "profiles_in_box": 100
     },
     "dfo-hal1002-20260817": {
       "first_seen": "2026-08-27T04:24:10.494857+00:00",
@@ -66,6 +66,34 @@
   },
   "source": "https://cproof.uvic.ca/gliderdata/deployments",
   "transects": [
+    {
+      "active": true,
+      "bbox_in_box": {
+        "lat": [
+          48.2163,
+          48.8967
+        ],
+        "lon": [
+          -126.1278,
+          -125.1656
+        ]
+      },
+      "color": "#9D0903",
+      "comment": "SVI Shelf from Bamfield",
+      "deployment": "dfo-eva035-20261201",
+      "files": {
+        "grid": "https://cproof.uvic.ca/gliderdata/deployments/dfo-eva035/dfo-eva035-20261201/L0-gridfiles/dfo-eva035-20261201_grid_adjusted.nc",
+        "timeseries": "https://cproof.uvic.ca/gliderdata/deployments/dfo-eva035/dfo-eva035-20261201/L0-timeseries/dfo-eva035-20261201.nc"
+      },
+      "first_seen": "2026-12-02T20:49:58.061048+00:00",
+      "glider": "dfo-eva035",
+      "last_fix": "2026-12-15T17:37:00+00:00",
+      "profiles_in_box": 100,
+      "profiles_total": 100,
+      "project": "LB Line",
+      "start": "2026-12-01T20:16:00+00:00",
+      "url": "https://cproof.uvic.ca/gliderdata/deployments/dfo-eva035/dfo-eva035-20261201"
+    },
     {
       "active": false,
       "bbox_in_box": {
@@ -98,34 +126,6 @@
       "active": false,
       "bbox_in_box": {
         "lat": [
-          48.2163,
-          48.8793
-        ],
-        "lon": [
-          -126.1278,
-          -125.1726
-        ]
-      },
-      "color": "#9D0903",
-      "comment": "SVI Shelf from Bamfield",
-      "deployment": "dfo-eva035-20261201",
-      "files": {
-        "grid": "https://cproof.uvic.ca/gliderdata/deployments/dfo-eva035/dfo-eva035-20261201/L0-gridfiles/dfo-eva035-20261201_grid_adjusted.nc",
-        "timeseries": "https://cproof.uvic.ca/gliderdata/deployments/dfo-eva035/dfo-eva035-20261201/L0-timeseries/dfo-eva035-20261201.nc"
-      },
-      "first_seen": "2026-12-02T20:49:58.061048+00:00",
-      "glider": "dfo-eva035",
-      "last_fix": "2026-12-08T16:53:00+00:00",
-      "profiles_in_box": 96,
-      "profiles_total": 96,
-      "project": "LB Line",
-      "start": "2026-12-01T20:16:00+00:00",
-      "url": "https://cproof.uvic.ca/gliderdata/deployments/dfo-eva035/dfo-eva035-20261201"
-    },
-    {
-      "active": false,
-      "bbox_in_box": {
-        "lat": [
           48.6117,
           48.899
         ],
@@ -151,5 +151,5 @@
       "url": "https://cproof.uvic.ca/gliderdata/deployments/dfo-hal1002/dfo-hal1002-20261103"
     }
   ],
-  "updated": "2026-12-13T12:29:38.631368+00:00"
+  "updated": "2026-12-15T18:59:26.361590+00:00"
 }
