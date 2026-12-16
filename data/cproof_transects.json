@@ -45,8 +45,8 @@
     },
     "dfo-eva035-20261201": {
       "first_seen": "2026-12-02T20:49:58.061048+00:00",
-      "last_fix": "2026-12-15T17:37:00+00:00",
-      "profiles_in_box": 100
+      "last_fix": "2026-12-15T20:53:00+00:00",
+      "profiles_in_box": 110
     },
     "dfo-hal1002-20260817": {
       "first_seen": "2026-08-27T04:24:10.494857+00:00",
@@ -71,14 +71,14 @@
       "bbox_in_box": {
         "lat": [
           48.2163,
-          48.8967
+          48.9016
         ],
         "lon": [
           -126.1278,
-          -125.1656
+          -125.1586
         ]
       },
-      "color": "#9D0903",
+      "color": "#107D21",
       "comment": "SVI Shelf from Bamfield",
       "deployment": "dfo-eva035-20261201",
       "files": {
@@ -87,9 +87,9 @@
       },
       "first_seen": "2026-12-02T20:49:58.061048+00:00",
       "glider": "dfo-eva035",
-      "last_fix": "2026-12-15T17:37:00+00:00",
-      "profiles_in_box": 100,
-      "profiles_total": 100,
+      "last_fix": "2026-12-15T20:53:00+00:00",
+      "profiles_in_box": 110,
+      "profiles_total": 110,
       "project": "LB Line",
       "start": "2026-12-01T20:16:00+00:00",
       "url": "https://cproof.uvic.ca/gliderdata/deployments/dfo-eva035/dfo-eva035-20261201"
@@ -151,5 +151,5 @@
       "url": "https://cproof.uvic.ca/gliderdata/deployments/dfo-hal1002/dfo-hal1002-20261103"
     }
   ],
-  "updated": "2026-12-15T18:59:26.361590+00:00"
+  "updated": "2026-12-16T11:24:42.840703+00:00"
 }
