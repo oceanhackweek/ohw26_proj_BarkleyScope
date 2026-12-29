@@ -9,7 +9,7 @@
       -124.5
     ]
   },
-  "catalogue_deployments": 127,
+  "catalogue_deployments": 128,
   "lookback_days": 30.0,
   "schema": 1,
   "seen": {
@@ -58,14 +58,75 @@
       "last_fix": "2026-12-08T12:37:00+00:00",
       "profiles_in_box": 651
     },
+    "dfo-k999-20261215": {
+      "first_seen": "2026-12-29T06:30:09.471626+00:00",
+      "last_fix": "2026-12-28T23:26:00+00:00",
+      "profiles_in_box": 636
+    },
     "dfo-walle652-20261023": {
       "first_seen": "2026-10-24T03:55:20.626664+00:00",
-      "last_fix": "2026-12-11T07:34:00+00:00",
+      "last_fix": "2026-12-28T21:56:00+00:00",
       "profiles_in_box": 255
     }
   },
   "source": "https://cproof.uvic.ca/gliderdata/deployments",
   "transects": [
+    {
+      "active": true,
+      "bbox_in_box": {
+        "lat": [
+          48.6405,
+          48.8813
+        ],
+        "lon": [
+          -126.79,
+          -125.2103
+        ]
+      },
+      "color": "#874B4C",
+      "comment": "Calvert Line outbound, Line P inbound  No Oxygen Data",
+      "deployment": "dfo-k999-20261215",
+      "files": {
+        "grid": "https://cproof.uvic.ca/gliderdata/deployments/dfo-k999/dfo-k999-20261215/L0-gridfiles/dfo-k999-20261215_grid.nc",
+        "timeseries": "https://cproof.uvic.ca/gliderdata/deployments/dfo-k999/dfo-k999-20261215/L0-timeseries/dfo-k999-20261215.nc"
+      },
+      "first_seen": "2026-12-29T06:30:09.471626+00:00",
+      "glider": "dfo-k999",
+      "last_fix": "2026-12-28T23:26:00+00:00",
+      "profiles_in_box": 636,
+      "profiles_total": 809,
+      "project": "Calvert Line",
+      "start": "2026-12-15T22:35:00+00:00",
+      "url": "https://cproof.uvic.ca/gliderdata/deployments/dfo-k999/dfo-k999-20261215"
+    },
+    {
+      "active": true,
+      "bbox_in_box": {
+        "lat": [
+          48.6943,
+          49.048
+        ],
+        "lon": [
+          -126.791,
+          -126.1933
+        ]
+      },
+      "color": "#107D21",
+      "comment": "Line P deployment",
+      "deployment": "dfo-walle652-20261023",
+      "files": {
+        "grid": "https://cproof.uvic.ca/gliderdata/deployments/dfo-walle652/dfo-walle652-20261023/L0-gridfiles/dfo-walle652-20261023_grid.nc",
+        "timeseries": "https://cproof.uvic.ca/gliderdata/deployments/dfo-walle652/dfo-walle652-20261023/L0-timeseries/dfo-walle652-20261023.nc"
+      },
+      "first_seen": "2026-10-24T03:55:20.626664+00:00",
+      "glider": "dfo-walle652",
+      "last_fix": "2026-12-28T21:56:00+00:00",
+      "profiles_in_box": 255,
+      "profiles_total": 1186,
+      "project": "Line P",
+      "start": "2026-10-23T19:01:00+00:00",
+      "url": "https://cproof.uvic.ca/gliderdata/deployments/dfo-walle652/dfo-walle652-20261023"
+    },
     {
       "active": false,
       "bbox_in_box": {
@@ -78,7 +139,7 @@
           -125.1586
         ]
       },
-      "color": "#107D21",
+      "color": "#9D0903",
       "comment": "SVI Shelf from Bamfield",
       "deployment": "dfo-eva035-20261201",
       "files": {
@@ -93,34 +154,6 @@
       "project": "LB Line",
       "start": "2026-12-01T20:16:00+00:00",
       "url": "https://cproof.uvic.ca/gliderdata/deployments/dfo-eva035/dfo-eva035-20261201"
-    },
-    {
-      "active": false,
-      "bbox_in_box": {
-        "lat": [
-          48.6943,
-          49.048
-        ],
-        "lon": [
-          -126.791,
-          -126.1933
-        ]
-      },
-      "color": "#456620",
-      "comment": "Line P deployment",
-      "deployment": "dfo-walle652-20261023",
-      "files": {
-        "grid": "https://cproof.uvic.ca/gliderdata/deployments/dfo-walle652/dfo-walle652-20261023/L0-gridfiles/dfo-walle652-20261023_grid.nc",
-        "timeseries": "https://cproof.uvic.ca/gliderdata/deployments/dfo-walle652/dfo-walle652-20261023/L0-timeseries/dfo-walle652-20261023.nc"
-      },
-      "first_seen": "2026-10-24T03:55:20.626664+00:00",
-      "glider": "dfo-walle652",
-      "last_fix": "2026-12-11T07:34:00+00:00",
-      "profiles_in_box": 255,
-      "profiles_total": 944,
-      "project": "Line P",
-      "start": "2026-10-23T19:01:00+00:00",
-      "url": "https://cproof.uvic.ca/gliderdata/deployments/dfo-walle652/dfo-walle652-20261023"
     },
     {
       "active": false,
@@ -151,5 +184,5 @@
       "url": "https://cproof.uvic.ca/gliderdata/deployments/dfo-hal1002/dfo-hal1002-20261103"
     }
   ],
-  "updated": "2026-12-18T04:38:39.100835+00:00"
+  "updated": "2026-12-29T06:30:09.471626+00:00"
 }
