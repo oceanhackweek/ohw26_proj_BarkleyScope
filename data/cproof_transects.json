@@ -60,45 +60,17 @@
     },
     "dfo-k999-20261215": {
       "first_seen": "2026-12-29T06:30:09.471626+00:00",
-      "last_fix": "2026-12-31T03:27:00+00:00",
+      "last_fix": "2026-12-31T12:05:00+00:00",
       "profiles_in_box": 636
     },
     "dfo-walle652-20261023": {
       "first_seen": "2026-10-24T03:55:20.626664+00:00",
-      "last_fix": "2026-12-30T21:42:00+00:00",
+      "last_fix": "2027-01-01T02:14:00+00:00",
       "profiles_in_box": 255
     }
   },
   "source": "https://cproof.uvic.ca/gliderdata/deployments",
   "transects": [
-    {
-      "active": true,
-      "bbox_in_box": {
-        "lat": [
-          48.6405,
-          48.8813
-        ],
-        "lon": [
-          -126.79,
-          -125.2103
-        ]
-      },
-      "color": "#874B4C",
-      "comment": "Calvert Line outbound, Line P inbound  No Oxygen Data",
-      "deployment": "dfo-k999-20261215",
-      "files": {
-        "grid": "https://cproof.uvic.ca/gliderdata/deployments/dfo-k999/dfo-k999-20261215/L0-gridfiles/dfo-k999-20261215_grid.nc",
-        "timeseries": "https://cproof.uvic.ca/gliderdata/deployments/dfo-k999/dfo-k999-20261215/L0-timeseries/dfo-k999-20261215.nc"
-      },
-      "first_seen": "2026-12-29T06:30:09.471626+00:00",
-      "glider": "dfo-k999",
-      "last_fix": "2026-12-31T03:27:00+00:00",
-      "profiles_in_box": 636,
-      "profiles_total": 845,
-      "project": "Calvert Line",
-      "start": "2026-12-15T22:35:00+00:00",
-      "url": "https://cproof.uvic.ca/gliderdata/deployments/dfo-k999/dfo-k999-20261215"
-    },
     {
       "active": true,
       "bbox_in_box": {
@@ -120,12 +92,40 @@
       },
       "first_seen": "2026-10-24T03:55:20.626664+00:00",
       "glider": "dfo-walle652",
-      "last_fix": "2026-12-30T21:42:00+00:00",
+      "last_fix": "2027-01-01T02:14:00+00:00",
       "profiles_in_box": 255,
-      "profiles_total": 1216,
+      "profiles_total": 1234,
       "project": "Line P",
       "start": "2026-10-23T19:01:00+00:00",
       "url": "https://cproof.uvic.ca/gliderdata/deployments/dfo-walle652/dfo-walle652-20261023"
+    },
+    {
+      "active": true,
+      "bbox_in_box": {
+        "lat": [
+          48.6405,
+          48.8813
+        ],
+        "lon": [
+          -126.79,
+          -125.2103
+        ]
+      },
+      "color": "#874B4C",
+      "comment": "Calvert Line outbound, Line P inbound  No Oxygen Data",
+      "deployment": "dfo-k999-20261215",
+      "files": {
+        "grid": "https://cproof.uvic.ca/gliderdata/deployments/dfo-k999/dfo-k999-20261215/L0-gridfiles/dfo-k999-20261215_grid.nc",
+        "timeseries": "https://cproof.uvic.ca/gliderdata/deployments/dfo-k999/dfo-k999-20261215/L0-timeseries/dfo-k999-20261215.nc"
+      },
+      "first_seen": "2026-12-29T06:30:09.471626+00:00",
+      "glider": "dfo-k999",
+      "last_fix": "2026-12-31T12:05:00+00:00",
+      "profiles_in_box": 636,
+      "profiles_total": 851,
+      "project": "Calvert Line",
+      "start": "2026-12-15T22:35:00+00:00",
+      "url": "https://cproof.uvic.ca/gliderdata/deployments/dfo-k999/dfo-k999-20261215"
     },
     {
       "active": false,
@@ -184,5 +184,5 @@
       "url": "https://cproof.uvic.ca/gliderdata/deployments/dfo-hal1002/dfo-hal1002-20261103"
     }
   ],
-  "updated": "2026-12-31T05:38:35.796957+00:00"
+  "updated": "2027-01-01T05:57:37.412177+00:00"
 }
